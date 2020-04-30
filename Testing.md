@@ -20,23 +20,23 @@ Requirements:
 - helpers.js imports chai statements as global variables
 
 Test Files:
-Listing.test.js
-LostAndFound.test.js
-Misc.test.js
-Skill.test.js
-Textbooks.test.js
-Transportation.test.js
-✅ About.test.js
-✅ Categories.test.js
-CreateAccount.test.js
-ForgotPassword.test.js
-✅ Home.test.js
-Landing.test.js
-Navbar.test.js
-Profile.test.js
-ResetPassword.test.js
-SignIn.test.js
-✅ Slideshow.test.js
+Listing.test.js  
+LostAndFound.test.js  
+Misc.test.js  
+Skill.test.js  
+Textbooks.test.js  
+Transportation.test.js  
+✅ About.test.js  
+✅ Categories.test.js  
+CreateAccount.test.js  
+ForgotPassword.test.js  
+✅ Home.test.js  
+Landing.test.js  
+Navbar.test.js  
+Profile.test.js  
+ResetPassword.test.js  
+SignIn.test.js  
+✅ Slideshow.test.js  
 
 
 ***
