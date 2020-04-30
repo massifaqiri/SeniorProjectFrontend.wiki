@@ -13,6 +13,34 @@ These are the content inside the subsection. The content could also be listed as
 * Utilizes Chai assertion library
 * Compares ShallowRenders and Snapshots
 
+```npm test``` with the script ```mocha ./src/tests/**/*.test.js --require @babel/register --require ignore-styles --require 'src/tests/helpers.js'```
+Requirements:
+- [@babel/register](https://babeljs.io/docs/en/babel-register/) transforms jsx elements
+- [ignore-styles]() disregards css files
+- helpers.js imports chai statements as global variables
+
+Test Files:
+Listing.test.js
+LostAndFound.test.js
+Misc.test.js
+Skill.test.js
+Textbooks.test.js
+Transportation.test.js
+✅ About.test.js
+✅ Categories.test.js
+CreateAccount.test.js
+ForgotPassword.test.js
+✅ Home.test.js
+Landing.test.js
+Navbar.test.js
+Profile.test.js
+ResetPassword.test.js
+SignIn.test.js
+✅ Slideshow.test.js
+
+
 ***
 Known Issues:
 Babel compiler
+![Syntax Error in ReactS3.js](https://github.com/faqima01/SeniorProjectFrontend/blob/mocha/src/tests/images/signatureSyntaxError.JPG)
+Mocha is a flexible testing framework, and requires a lot of customized setup. At this time we are not sure if the versions of Mocha and/or its dependencies are compatable with the current versions of Node and React; we have not been able to find a solution to the above issue.
