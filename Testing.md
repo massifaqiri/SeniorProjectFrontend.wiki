@@ -4,10 +4,23 @@
 ✅ Functional  
 
 ## Selenium (Functional)
-These are the content inside the subsection. The content could also be listed as bulletpoints, as following: 
-* Item1
-* Item2
-* etc...
+* Uses Selenium WebDriver with Jasmine  
+* Testing of Categories
+
+Test File:
+✅ Campusshare_spec.js  
+
+Files Passed:  
+✅ LostAndFound.jsx  
+✅ Misc.jsx  
+✅ Skill.jsx  
+✅ Textbooks.jsx  
+✅ Transport.jsx  
+✅ About.jsx  
+✅ Categories.jsx  
+✅ Navbar.jsx  
+✅ SignIn.jsx  
+✅ Slideshow.jsx  
 
 ## Mocha (Unit & Integration)
 * Utilizes Chai assertion library
