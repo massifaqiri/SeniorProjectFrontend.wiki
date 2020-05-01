@@ -7,6 +7,17 @@
 * Uses Selenium WebDriver with Jasmine  
 * Testing of Categories
 
+Installing Selenium:  
+* ```npm install selenium-webdriver```  
+* ```npm install -g jasmine```  
+* Download ChromeDriver (https://sites.google.com/a/chromium.org/chromedriver/downloads)
+* ```npm install```
+* ```npm test```
+
+Problems fixed:
+* I had problems finding the chromedriver download but I used the following to set the PATH
+** 
+
 Test File:  
 ✅ Campusshare_spec.js  
 
