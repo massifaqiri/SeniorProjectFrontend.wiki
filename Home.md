@@ -1,4 +1,4 @@
-# This is the big title!
+# Campus Share
 
 ## This is a subsection's title
 These are the content inside the subsection. The content could also be listed as bulletpoints, as following: 
