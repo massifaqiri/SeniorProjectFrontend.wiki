@@ -15,8 +15,8 @@ Installing Selenium:
 * ```npm test```
 
 Problems fixed:
-* I had problems finding the chromedriver download but I used the following to set the PATH
-** 
+* I had problems finding the chromedriver download but I used the following to set the PATH  
+ ```$env:Path += ";C:\Users\Sam Sixta\Downloads\chromedriver_win32"```  
 
 Test File:  
 ✅ Campusshare_spec.js  
