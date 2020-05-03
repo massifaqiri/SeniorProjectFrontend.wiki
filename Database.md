@@ -7,4 +7,4 @@ AWS RDS also has made monitoring the database very easy for CampusShare develope
 Besides AWS RDS's tools, one of the tools that facilitated the interaction between CampusShare developers and AWS RDS was MySQL Workbench. MySQL Workbench facilitated CampusShare developers to create tables, schemas, and modify the tables and their records. Its interactive and GUI interface made it easier for the developers to interact with the database instantly and bring modifications in a fast and easy-to-understand way.
 
 ## Database Schema
-![CampusShare DB Schema](https://bn1303files.storage.live.com/y4pD3cx89FqaojQs4ycLxKgFt2wZ6Rs5iFU56lcDcz-OkxPXytsSXUqCnARzoDKNdAzcd3yqoUHXCIfWseLMmL5f5rIAyOKj21MXNAWuKg3v0pMBb8hNRAzIQmSh0NI6MNZ32KGOr5OilwWY6xHX54ai8GIJ4kwNrbrZIRj-PIxY2dHuwx45urIQHVo2EZ4ZhPv/CampusShare%20DB.png?psid=1&width=1213&height=854)
+![CampusShare DB Schema](https://bn1303files.storage.live.com/y4mnVb1naLuich_vXOoSutdiLhUH4Ks__90gJS4ZjKq1dXq8JnqaIjxYdwuvXiWTva9cb7xyEK1OcalE5k8_IDaNnvNW2PaO38_-vw9saJ2xlJGc1XF5ZG_BNqfzzX9nbe4qiJtbLOcDJg-i5yd8x-CKBiV4wpCX4CBIpGmvSE54AK18lzPz2lL3PXd_H_zTLVMngZYDJsuYU_ZFFB6m7Jv-g/CampusShare%20DB.png?psid=1&width=1124&height=791)
