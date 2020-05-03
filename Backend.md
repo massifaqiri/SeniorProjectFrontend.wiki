@@ -1,4 +1,4 @@
-# Our Serverless Model
+## Our Serverless Model
 The model? Explain it
 
 CampusShare application is built on a serverless backend model. Its backend is basically a bunch of APIs and Lambda functions that are invoked upon need. CampusShare's backend mostly handles the communication of the frontend of the application with the database. CampusShare's serverless backend model is illustrated as below: 
@@ -8,8 +8,8 @@ As illustrated above, whenever an API is invoked, its respective AWS Lambda func
 
 CampusShare's backend is utilizing four AWS Lambda functions that handle Insert, Select, Update, and Delete operations. Those functions are running on Node.js. Those functions are invoked by four APIs that are managed by AWS API Gateway. AWS API Gateway manages the APIs including dashboard measuring their latency and performance. In order to enhance the APIs security, they are all protected by API Keys, which should be included in the header when invoking them. The API key is stored in the developers' local .env and AWS as environment variable. 
 
-# Our Backend APIs
-## 'Select' API
+## Our Backend APIs
+### 'Select' API
 
 * **Purpose:** This API serves the 'Select' operations on the database. 
 * **URL:** https://h1xqnteg60.execute-api.us-east-2.amazonaws.com/SelectProd
