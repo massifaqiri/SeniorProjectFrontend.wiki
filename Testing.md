@@ -33,6 +33,9 @@ Files Passed:
 ✅ SignIn.jsx  
 ✅ Slideshow.jsx  
 
+What to see if passing:  
+![Testing](C:\Users\vball\Pictures\passTest)
+
 ## Mocha (Unit & Integration)
 * Utilizes Chai assertion library
 * Compares ShallowRenders and Snapshots
