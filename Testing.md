@@ -33,6 +33,9 @@ Files Passed:
 ✅ SignIn.jsx  
 ✅ Slideshow.jsx  
 
+What should happen if it passes:
+![image](https://user-images.githubusercontent.com/32494159/80920233-0d596680-8d34-11ea-8105-7ae2fa6bdb56.png)  
+
 ## Mocha (Unit & Integration)
 * Utilizes Chai assertion library
 * Compares ShallowRenders and Snapshots
