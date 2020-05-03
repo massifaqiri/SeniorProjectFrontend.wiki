@@ -6,7 +6,7 @@ AWS Amplify also auto-deploys the application upon any merge to the master branc
  
 ## More on AWS Amplify
 
-AWS Amplify has a lot of capabilities, some which that CampusShare developed have used are:
+AWS Amplify has a lot of capabilities, some which that CampusShare developers have used are:
 * It is automatically HTTP-secured and renewed by AWS Amplify.
 * It is used to test deploy any development branch of the repository before merging it to master.
 * When submitting a pull request, the AWS Amplify runs a test to check if it will build and deploy successfully before merging it master. The notification is also linked to the Slack channel of the developers.
