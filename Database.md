@@ -1,5 +1,9 @@
-## Operation Platform: AWS RDS
+## Operation Platforms: AWS RDS and MySQL Workbench
+CampusShare application's database is operated with MySQL on AWS RDS (Relational Database Service) because it is scalable, cloud-operated, secure, and cost-efficient. It is deployed on port 3306 on 3 zones of the us-east-2a (Ohio) region of AWS, which guarantees the availability of the data for its developers. AWS RDS also takes snapshots and automated backups of the database regularly to prevent any loss of the data and provide snapshots of the data from the past. In order to enhance its security, CampusShare's serverless backend communicates with the database, so that the frontend developers do not interact with the database directly. 
 
-## Honorable Mention: MySQL Workbench
+AWS RDS also has made monitoring the database very easy for CampusShare developers, with its over 17 metrics. Some of its metrics are illustrated below:
+![CampusShare RDS Dashboard](https://bn1303files.storage.live.com/y4pV4pnzhTIaEYfx7CK4nLMerl_ProDV70WpFIYkilgBWsR8z84Tb_9bHraFzK9mJyMHcIBDop2xQrSAuRexji6u_6TuXdODSKyjHduOXuAxurChAOc4Ol1XbqsWCN5jw0Q9vZmR2pzbTuh9mknXXUToXLIRcx6VRj_PqfLkii9XsSBFQtIBWjtoNyINq8muNvbpCvbSGWhznYbtLiR-YvDrqEqG_8VFe5_w-2pM8YjXGk/rds-dashboard.png?psid=1&width=1444&height=659)
+
+Besides AWS RDS's tools, one of the tools that facilitated the interaction between CampusShare developers and AWS RDS was MySQL Workbench. MySQL Workbench facilitated CampusShare developers to create tables, schemas, and modify the tables and their records. Its interactive and GUI interface made it easier for the developers to interact with the database instantly and bring modifications in a fast and easy-to-understand method.
 
 ## Database Schema
