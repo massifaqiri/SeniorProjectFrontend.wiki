@@ -5,7 +5,6 @@
 ## Custom Styling
 Color Palette  
 * Paper: #F4F4F4 (Light Background)  
-* Logo Blue: #0080fe  
-* Current Blue (Grab RGB/Hex) and Variations  
+* Logo Blue: #0080fe   
 * Charcoal: #373737  
-* Accent: Coral #FF533D  
+* Accent: Coral / #FF533D  
