@@ -33,8 +33,8 @@ Files Passed:
 ✅ SignIn.jsx  
 ✅ Slideshow.jsx  
 
-What to see if passing:  
-![Testing](C:\Users\vball\Pictures\passTest)
+What to see if passing: 
+
 
 ## Mocha (Unit & Integration)
 * Utilizes Chai assertion library
