@@ -4,7 +4,7 @@ CampusShare application is built on a serverless backend model. Its backend is b
 
 As illustrated above, whenever an API is invoked, its respective AWS Lambda function is triggered. Those AWS Lambda functions are responsible for the CRUD (Create, Read, Update, Delete) operations on the application's database on AWS RDS. 
 
-CampusShare's backend is utilizing four AWS Lambda functions that handle Insert, Select, Update, and Delete operations. Those functions are running on Node.js. Those functions are invoked by four APIs that are managed by AWS API Gateway. AWS API Gateway manages the APIs including dashboard measuring their latency and performance. In order to enhance the APIs security, they are all protected by API Keys, which should be included in the header when invoking them. The API key is stored in the developers' local .env and AWS as environment variable. 
+CampusShare's backend is utilizing four AWS Lambda functions that handle Insert, Select, Update, and Delete operations. Those functions are running on Node.js. Those functions are invoked by four APIs that are managed by AWS API Gateway. AWS API Gateway manages the APIs including providing API key and dashboard for measuring their latency and performance over time. In order to enhance the APIs security, they are all protected by API Keys, which should be included in the header when invoking them. The API key is stored in the developers' local .env and as environment variable in AWS. 
 
 ## Our Backend APIs
 ### 'Select' API
