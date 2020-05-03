@@ -1,6 +1,4 @@
 ## Our Serverless Model
-The model? Explain it
-
 CampusShare application is built on a serverless backend model. Its backend is basically a bunch of APIs and Lambda functions that are invoked upon need. CampusShare's backend mostly handles the communication of the frontend of the application with the database. CampusShare's serverless backend model is illustrated as below: 
 ![CampusShare Serverless Backend Model](https://miro.medium.com/max/1200/1*qw_6bzEbf2-Rz0bs2quW0Q.png)
 
