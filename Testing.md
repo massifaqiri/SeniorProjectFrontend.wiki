@@ -33,9 +33,6 @@ Files Passed:
 ✅ SignIn.jsx  
 ✅ Slideshow.jsx  
 
-What to see if passing: 
-
-
 ## Mocha (Unit & Integration)
 * Utilizes Chai assertion library
 * Compares ShallowRenders and Snapshots
