@@ -68,6 +68,6 @@ SignIn.test.js
 
 ***
 Known Issues:
-Babel compiler
+React-s3 prevents tests with shallow renders or snapshot comparisons:
 ![Syntax Error in ReactS3.js](https://github.com/faqima01/SeniorProjectFrontend/blob/mocha/src/tests/images/signatureSyntaxError.JPG)
-Mocha is a flexible testing framework, and requires a lot of customized setup. At this time we are not sure if the versions of Mocha and/or its dependencies are compatable with the current versions of Node and React; we have not been able to find a solution to the above issue.
+Mocha is a flexible testing framework, and requires a lot of customized setup. At this time we have not been able to find a solution to the above issue.
