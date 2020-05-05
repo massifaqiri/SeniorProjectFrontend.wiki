@@ -1,6 +1,6 @@
 # Tools
-* React
-* Bootstrap
+* Javascript: [React Components](https://reactjs.org/)
+* CSS: [React-Bootstrap](https://react-bootstrap.netlify.app/)
 
 ## Custom Styling
 Color Palette  
