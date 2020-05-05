@@ -1,10 +1,7 @@
 ## CampusShare
 
 ### What is it?
-CampusShare is the product of a year-long senior project between three computer science students at Luther College. The creators (right) conceptualized this app based on the following principles: 
-* Collaboration  
-* Sustainability  
-* Inclusivity  
+CampusShare is a product for sharing services of various categories. This will help Luther students make friends and have a better college experience through sharing and receiving within our college community.
 
 ### Future Implementations  
 * Real-time Notifications  
