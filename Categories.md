@@ -1,6 +1,2 @@
 CampusShare application facilitates the sharing of concrete and abstract items in 14 categories. Unfortunately, due to time constraints, the application has fully developed 5 categories out of the 14 planned categories. Although they are all visible on the Categories page, only 5 of them are enabled which are: Lost&Found, Miscellaneous, Skills, Textbooks, and Transportation. All of the categories are illustrated below:
 ![CampusShare Categories](https://bn1303files.storage.live.com/y4mFMHk4F_KRt01ishXKUQ62T963cgQXa8mes6Y2o44xjTHPrDV-Jm6FIgFrz2h41npRyOubv5t2F88hkFEHwguzP7JWU9H6s6CK6slcO1owPG5LjjXv6LPwQSkeLC86Z6K3_H3JkqhQ4tkRylCBZdyRrQ-D96s0h8XBpzEBspWUb7XW2dYl08eBY4zfGCSlB-h7QbEMQr1f83Cp8vTE96Rew/categories.png?psid=1&width=1444&height=682)
-
-The Transportation Page is to help someone in need of a ride. People can find someone who is going to the same place and pick a time to carpool and save money!  
-
-The Skills Page is to help share your specific skills with the Luther community. People could share their skills on sewing or possibly in sports. This could help Luther students bond and learn about each other easily.
